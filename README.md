@@ -42,7 +42,7 @@ npm install
 Start the server:
 
 ```bash
-node project.js
+node index.js
 ```
 
 ## API Endpoints
