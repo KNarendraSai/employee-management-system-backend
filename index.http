@@ -1,0 +1,62 @@
+post http://localhost:3002/registration/
+Content-Type: application/json 
+
+{
+    "name" : "Mohammed Aayan",
+    "username" : "Aayan",
+    "password" : "Aayan@1234",
+    "age" : 22,
+    "role" : "PCBA-Testing",
+    "department" : "Tejas-Network",
+    "salary" : 50000
+}
+### 
+
+# LOGIN API
+post http://localhost:3002/login/
+Content-Type: application/json 
+
+{
+    "username" : "naru",
+    "password" : "naru@7245"
+}
+### 
+
+# GET API
+get http://localhost:3002/employees/ 
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlRhbmlzaCIsImlhdCI6MTc4Mjk2OTQ0M30.TE_cjEgUvgQ3zjhigzlNpdSZNIgMzM7BEmRlTlQQ_MI
+### 
+
+get http://localhost:3002/profile/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hcnUiLCJyb2xlIjoiU29mdHdhcmUgRGV2ZWxvcGVyIiwiaWF0IjoxNzgyOTcyMTY1fQ.uSxo9KmYh86PfU7XFJCCfzPcExaNahTWp3lhV81QbxM
+
+# GET BY ID
+get http://localhost:3002/employees/8/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlRhbmlzaCIsImlhdCI6MTc4Mjk2OTQ0M30.TE_cjEgUvgQ3zjhigzlNpdSZNIgMzM7BEmRlTlQQ_MI
+### 
+
+# Update Employee
+put http://localhost:3002/update/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlRhbmlzaCIsImlhdCI6MTc4Mjk2OTQ0M30.TE_cjEgUvgQ3zjhigzlNpdSZNIgMzM7BEmRlTlQQ_MI
+Content-Type: application/json 
+
+{
+    "username" : "Venkatsai"
+}
+###
+# DELETE API
+delete http://localhost:3002/delete/10/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlRhbmlzaCIsImlhdCI6MTc4Mjk2OTQ0M30.TE_cjEgUvgQ3zjhigzlNpdSZNIgMzM7BEmRlTlQQ_MI
+### 
+
+# CHANGE PASSWORD
+put http://localhost:3002/changepassword/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlRhbmlzaCIsImlhdCI6MTc4Mjk2OTQ0M30.TE_cjEgUvgQ3zjhigzlNpdSZNIgMzM7BEmRlTlQQ_MI
+Content-Type: application/json 
+
+{
+    "username" : "naru",
+    "password" : "naru@1234",
+    "newpassword" : "naru@7245"
+
+}
